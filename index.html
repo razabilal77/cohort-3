@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A3 CSS Flexbox & Position Assignment</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#0f172a,#1e293b,#020617);
+            color:white;
+        }
+
+        .container{
+            width:90%;
+            max-width:900px;
+            text-align:center;
+        }
+
+        h1{
+            font-size:3rem;
+            margin-bottom:10px;
+        }
+
+        p{
+            color:#cbd5e1;
+            margin-bottom:45px;
+            font-size:18px;
+        }
+
+        .cards{
+            display:flex;
+            gap:25px;
+            justify-content:center;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:250px;
+            background:rgba(255,255,255,.08);
+            backdrop-filter:blur(12px);
+            border:1px solid rgba(255,255,255,.15);
+            border-radius:20px;
+            padding:30px 20px;
+            transition:.35s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 20px 40px rgba(0,0,0,.35);
+        }
+
+        .emoji{
+            font-size:50px;
+            margin-bottom:15px;
+        }
+
+        .card h2{
+            margin-bottom:12px;
+            font-size:22px;
+        }
+
+        .card p{
+            font-size:15px;
+            margin-bottom:20px;
+        }
+
+        a{
+            display:inline-block;
+            text-decoration:none;
+            background:#22c55e;
+            color:white;
+            padding:12px 26px;
+            border-radius:30px;
+            font-weight:600;
+            transition:.3s;
+        }
+
+        a:hover{
+            background:#16a34a;
+        }
+
+        footer{
+            margin-top:45px;
+            color:#94a3b8;
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎨 CSS Assignment 3</h1>
+
+    <p>
+        Flexbox & Position based UI Designs
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🥔</div>
+            <h2>Chips Landing Page</h2>
+            <p>Modern product landing page using Flexbox & Position.</p>
+            <a href="./CHIPS/index.html">Open Project</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎭</div>
+            <h2>Squid Game</h2>
+            <p>Movie landing page inspired by Squid Game.</p>
+            <a href="./squid game/index.html">Open Project</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🖼️</div>
+            <h2>NFT Cards</h2>
+            <p>Responsive NFT Card Gallery using Flexbox.</p>
+            <a href="./NFT_Cards/index.html">Open Project</a>
+        </div>
+
+    </div>
+
+    <footer>
+        Assignment • HTML • CSS • Flexbox • Position
+    </footer>
+
+</div>
+
+</body>
+</html>
